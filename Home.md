@@ -1,8 +1,8 @@
 Welcome to the php-sports-planning wiki!
 
-##schedules
+# schedules
 
-#counters
+## counters
 De volgende counters bestaan :
 |naam|omschrijving|sporten|aantal items|
 | ---------- | -------- | -------- | -------- |
@@ -12,6 +12,7 @@ De volgende counters bestaan :
 |Home|hoe vaak een deelnemer "Home" heeft gespeeld|"Against - H2h" & "Against - GamesPerPlace"|1|
 |Together|met wie je in 1 wedstrijd hebt gespeeld|"With" & "Against - H2h" & "Against - GamesPerPlace"|2|
 
+## volgorde & afhankelijkheden
 Bij het aanmaken van een schedule voor meerdere sporten wil je dat de deelnemers even vaak samen spelen.
 De volgorde van het verwerken van de sporten en de voorwaarden staan hieronder beschreven:
 
