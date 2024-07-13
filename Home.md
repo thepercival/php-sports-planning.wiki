@@ -5,6 +5,7 @@ Welcome to the php-sports-planning wiki!
 #counters
 De volgende counters bestaan :
 |naam|omschrijving|sporten|aantal items|
+| ---------- | -------- | -------- | -------- |
 |Amount|hoe vaak een deelnemer is toegekend(Assigned)|alle|1|
 |With|met wie je in 1 team hebt gespeeld|"Against - GamesPerPlace"|2|
 |Against|tegen wie je hebt gespeeld|"Against - H2h" & "Against - GamesPerPlace"|2|
@@ -14,6 +15,7 @@ De volgende counters bestaan :
 Bij het aanmaken van een schedule voor meerdere sporten wil je dat de deelnemers even vaak samen spelen.
 De volgorde van het verwerken van de sporten en de voorwaarden staan hieronder beschreven:
 
+| ---------- | -------- | -------- | -------- | -------- | -------- |
 |volgorder|naam|voorbeeld|omschrijving|afhankelijke counters|toepasbare counters|
 |1|AllInOneGame|wielrennen|Iedereen speelt tegelijk|||
 |2|Single|sjoelen|1 of meerdere spelers spelen samen||Amount & Together|
