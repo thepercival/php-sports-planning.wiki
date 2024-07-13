@@ -15,8 +15,8 @@ De volgende counters bestaan :
 Bij het aanmaken van een schedule voor meerdere sporten wil je dat de deelnemers even vaak samen spelen.
 De volgorde van het verwerken van de sporten en de voorwaarden staan hieronder beschreven:
 
-| ---------- | -------- | -------- | -------- | -------- | -------- |
 |volgorder|naam|voorbeeld|omschrijving|afhankelijke counters|toepasbare counters|
+| ---------- | -------- | -------- | -------- | -------- | -------- |
 |1|AllInOneGame|wielrennen|Iedereen speelt tegelijk|||
 |2|Single|sjoelen|1 of meerdere spelers spelen samen||Amount & Together|
 |3|Against-H2h"|Is altijd "1vs1", je geeft op hoevaak iedereen tegen elkaar speelt (max 4)|Together|Amount & Together & Home|
