@@ -19,6 +19,6 @@ De volgorde van het verwerken van de sporten en de voorwaarden staan hieronder b
 |volgorder|naam|voorbeeld|omschrijving|afhankelijke counters|toepasbare counters|
 | ---------- | -------- | -------- | -------- | -------- | -------- |
 |1|AllInOneGame|wielrennen|Iedereen speelt tegelijk|||
-|2|Single|sjoelen|1 of meerdere spelers spelen samen||Amount & Together|
+|2|Single|sjoelen|1 of meerdere spelers spelen samen||Amount(sort) & Together|
 |3|Against-H2h|voetbal|Is altijd "1vs1", je geeft op hoevaak iedereen tegen elkaar speelt (max 4)||Home|
 |4|Against-GamesPerPlace|tennis (veranderende teams)|Is "1vs2" of "2vs2", je geeft op hoevaak iedereen speelt. Wanneer niet iedereen even vaak kan spelen dan is het opgegeven aantal het maximum|Together & Home|Amount & Together & Home & With & Against|
