@@ -4,7 +4,7 @@ Welcome to the php-sports-planning wiki!
 Every sport has one of the defined [GameModes](#GameModes). Per gamemode there can be a 
 
 # GameModes
-|name|example|description|nrOfGamePlaces
+|name|example|description|nrOfGamePlaces|
 | ---------- | -------- | -------- |
 |AllInOneGame|cycling, "formula 1"-racing, marathon|All competitors play which eachother in a game|nrOfPoulePlaces|
 |Single|shuffleboard or bridge|1 or more competitors play with eachother in a game|1 <= x <= max of (4 or nrOfPoulePlaces)|
