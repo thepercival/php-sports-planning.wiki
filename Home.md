@@ -23,14 +23,14 @@ Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name 
 
 ## restrictions 
 There are some restrictions to the combination of SportSchedules:
-1 For SportSchedules with a Sport with GameMode Against there are 3 combinations of nrOfHomePlaces and nrOfAwayPlaces available. 
-|nrOfHomePlaces| vs | nrOfAwayPlaces|
-| ---------- | -------- | -------- |
-| 1 | vs | 1 |
-| 1 | vs | 2 |
-| 2 | vs | 2 |
-2 For SportSchedules with a Sport with GameMode Single the maximum nrOfGamePlaces is 4
-3 ..
+1. For SportSchedules with a Sport with GameMode Against there are 3 combinations of nrOfHomePlaces and nrOfAwayPlaces available. 
+|nrOfHomePlaces vs nrOfAwayPlaces|
+| ---------- | -------- |
+| 1 vs 1 |
+| 1 vs 2 |
+| 2 vs 2 |
+2. For SportSchedules with a Sport with GameMode Single the maximum nrOfGamePlaces is 4
+3. ..
  
 #TODO write tests to check if business-exceptions are thrown when these restrictions are not met.
 #TODO check these restrictions also on the frontend side.
