@@ -1,9 +1,9 @@
 Welcome to the php-sports-planning wiki!
 
 # Sports
-Every sport has one of the defined GameModes.
+Every sport has one of the defined [GameModes](#GameModes).
 
-# GameModes
+#GameModes
 |name|example|description|
 | ---------- | -------- | -------- |
 |AllInOneGame|cycling, "formula 1"-racing, marathon||All competitors play which eachother in a game|
