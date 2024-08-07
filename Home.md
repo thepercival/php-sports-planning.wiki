@@ -24,7 +24,7 @@ Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name 
 ## restrictions 
 There are some restrictions to the combination of SportSchedules:
 1. For SportSchedules with a Sport with GameMode Against there are 3 combinations of nrOfHomePlaces and nrOfAwayPlaces available. 
-|nrOfHomePlaces vs nrOfAwayPlaces|
+| nrOfHomePlaces vs nrOfAwayPlaces |
 | ---------- |
 | 1 vs 1 |
 | 1 vs 2 |
