@@ -1,7 +1,7 @@
 Welcome to the php-sports-planning wiki!
 
 # Sports
-Every sport has one of the defined [GameModes](# GameModes).
+Every sport has one of the defined [GameModes](#GameModes).
 
 # GameModes
 |name|example|description|
