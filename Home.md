@@ -18,7 +18,7 @@ Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name 
 |nrOfPlaces|SportSchedules|GameModes|
 | ---------- | -------- | -------- |
 | 6 | [{"nrOfHomePlaces":1,"nrOfAwayPlaces":1,"nrOfH2H":1}] | Against |
-| 8 | [{"nrOfGamesPerPlace":1,"nrOfGamePlaces":4}, {"nrOfHomePlaces":1,"nrOfAwayPlaces":1,"nrOfH2H":1}] | Single, Against |
+| 8 | [{"nrOfGamesPerPlace":1,"nrOfGamePlaces":4}, {"nrOfHomePlaces":2,"nrOfAwayPlaces":2,"nrOfGamesPerPlace":2}] | Single, Against |
 | 8 | [{"nrOfGamesPerPlace":4}, {"nrOfGamesPerPlace":3,"nrOfGamePlaces":2}] | AllInOneGame, Single |
   
 ## GamesCreation
