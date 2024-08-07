@@ -13,15 +13,29 @@ Every sport has one of the defined [GameModes](#GameModes). Per gamemode there c
 
 # PlanningSchedules
 Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name is based on these two properties. 
-[]
+
 ## examples 
 |nrOfPlaces|SportSchedules|GameModes|
 | ---------- | -------- | -------- |
 | 6 | [{"nrOfHomePlaces":1,"nrOfAwayPlaces":1,"nrOfH2H":1}] | Against |
 | 8 | [{"nrOfGamesPerPlace":1,"nrOfGamePlaces":4}, {"nrOfHomePlaces":2,"nrOfAwayPlaces":2,"nrOfGamesPerPlace":2}] | Single, Against |
 | 8 | [{"nrOfGamesPerPlace":4}, {"nrOfGamesPerPlace":3,"nrOfGamePlaces":2}] | AllInOneGame, Single |
-  
-## GamesCreation
+
+## restrictions 
+There are some restrictions to the combination of SportSchedules:
+1 For SportSchedules with a Sport with GameMode Against there are 3 combinations of nrOfHomePlaces and nrOfAwayPlaces available. 
+|nrOfHomePlaces| vs | nrOfAwayPlaces|
+| ---------- | -------- | -------- |
+| 1 | vs | 1 |
+| 1 | vs | 2 |
+| 2 | vs | 2 |
+2 For SportSchedules with a Sport with GameMode Single the maximum nrOfGamePlaces is 4
+3 ..
+ 
+#TODO write tests to check if business-exceptions are thrown when these restrictions are not met.
+#TODO check these restrictions also on the frontend side.
+
+## gamesCreation
 To create the correct games based on the PlanningSchedule the following things should be considered:
 Every competitor should play
 1 the same nrOfGames
