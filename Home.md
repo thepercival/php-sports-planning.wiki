@@ -11,7 +11,30 @@ Every sport has one of the defined [GameModes](#GameModes). Per gamemode there c
 |Against|football or basketball|2 competitors battle against eachother ina game|nrOfGamePlaces is divided in 2 AgainstSides. Home and Away, each has a nrOfPlaces available with a maximum of 2|
 
 
-# schedules
+# PlanningSchedules
+Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name is based on these two properties. 
+[]
+## examples 
+|nrOfPlaces|SportSchedules|GameModes|
+| ---------- | -------- | -------- | ------- |
+| 6 | [{"nrOfHomePlaces":1,"nrOfAwayPlaces":1,"nrOfH2H":1}] | Against |
+| 8 | [{"nrOfGamesPerPlace":1,"nrOfGamePlaces":4}, {"nrOfHomePlaces":1,"nrOfAwayPlaces":1,"nrOfH2H":1}] | Single, Against |
+| 8 | [{"nrOfGamesPerPlace":4}, {"nrOfGamesPerPlace":3,"nrOfGamePlaces":2}] | AllInOneGame, Single |
+  
+## GamesCreation
+To create the correct games based on the PlanningSchedule the following things should be considered:
+Every competitor should play
+1 the same nrOfGames
+2 the same nrOfGames at Home if there are Sports with GameMode Against
+4 the same nrOfGames Against eachother if there are Sports with GameMode Against
+5 the same nrOfGames With eachother if there are Sports with GameMode Against and has a Side with multiple nrOfPlaces
+6 the same nrOfGames Together(including Sports with GameMode Single and Against)
+
+Because creating these games for a certain PlanningSchedule can be time-consuming. There are two extra properties added: "succeededMargin" and "nrOfTimeoutSecondsTried". 
+
+Why these properties are added and how the 5 above criteria should be met will be explained in the following chapter. 
+ 
+
 
 ## counters
 De volgende counters bestaan :
