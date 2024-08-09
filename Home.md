@@ -25,8 +25,8 @@ Each PlanningSchedule has one or more SportSchedules for a nrOfPlaces. The name 
 There are some restrictions to the combination of SportSchedules:
 1. For SportSchedules with a Sport with GameMode Against there are 3 combinations of nrOfHomePlaces and nrOfAwayPlaces available: "1 vs 1", "1 vs 2" and "2 vs 2"
 2. For SportSchedules with a Sport with GameMode Single the maximum nrOfGamePlaces is 4
-3. The maximum nrOfGames can have a maximum of ...
-4. The nrOfSportSchedules is ...
+3. The maximum nrOfGames is 496
+4. The maximum nrOfSportSchedules is 12
  
 #TODO write tests to check if business-exceptions are thrown when these restrictions are not met.
 #TODO check these restrictions also on the frontend side.
@@ -36,9 +36,9 @@ To create the correct games based on the PlanningSchedule the following things s
 Every competitor should play
 1 the same nrOfGames
 2 the same nrOfGames at Home if there are Sports with GameMode Against
-4 the same nrOfGames Against eachother if there are Sports with GameMode Against
-5 the same nrOfGames With eachother if there are Sports with GameMode Against and has a Side with multiple nrOfPlaces
-6 the same nrOfGames Together(including Sports with GameMode Single and Against)
+3 the same nrOfGames Against eachother if there are Sports with GameMode Against
+4 the same nrOfGames With eachother if there are Sports with GameMode Against and has a Side with multiple nrOfPlaces
+5 the same nrOfGames Together(including Sports with GameMode Single and Against)
 
 Because creating these games for a certain PlanningSchedule can be time-consuming. There are two extra properties added: "succeededMargin" and "nrOfTimeoutSecondsTried". 
 
