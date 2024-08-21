@@ -1,5 +1,7 @@
 Welcome to the php-sports-planning wiki!
 
+[![PHPUnit](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml)
+
 # Sports
 Every sport has one of the defined [GameModes](#GameModes). Per gamemode there can be a 
 
