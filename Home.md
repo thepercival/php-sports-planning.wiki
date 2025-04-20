@@ -1,5 +1,9 @@
 Welcome to the php-sports-planning wiki!
 
+#Migration
+Can schedule have more than one sporttype?
+
+
 [![PHPUnit](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml)
 
 [![codecov](https://codecov.io/github/thepercival/php-sports-planning/graph/badge.svg?token=XOBQGY4D6Z)](https://codecov.io/github/thepercival/php-sports-planning)
