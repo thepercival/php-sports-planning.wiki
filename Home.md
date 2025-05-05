@@ -3,12 +3,19 @@ Welcome to the php-sports-planning wiki!
 #Migration
 @TODO
 
-Eerst uitleggen hoe een aanvraag binnen komt, de hele verwerking en de limitatie en waar deze te vinden zijn.
 
-Leg de flow van de actie uit in SportScheduler API en in planning slechts zaken vast leggen van algemeen belang
-Er kan via een InputConfiguration een aanvraag voor een planning gedaan worden via de SportsScheduler API.
-Een aanvraag kan verschillende antwoorden geven:
 
+```mermaid
+sequenceDiagram
+        actor req as planning<br/>requester 
+        actor api as planning<br/>api
+        actor topic as calculate<br/>topic
+        req->>api: GET {inputconfig}
+        api->>req: 200/202/204 {planning}|null
+        api->>topic: 200/202/204 {inputconfig} 
+```
+
+Wanneer een a
 
 
 [![PHPUnit](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml)
