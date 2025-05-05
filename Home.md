@@ -3,6 +3,9 @@ Welcome to the php-sports-planning wiki!
 #Migration
 @TODO
 
+Schedules zijn gebaseerd op :
+https://www.jdawiseman.com/papers/tournaments/tournaments.html
+https://www.durangobill.com/BridgeCyclicSolutions.html
 
 
 ```mermaid
