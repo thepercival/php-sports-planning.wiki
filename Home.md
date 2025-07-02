@@ -1,36 +1,58 @@
-Welcome to the php-sports-planning wiki!
+[![PHPUnit](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml)
 
-#Migration
-@TODO
 
-Schedules zijn gebaseerd op :
+[![codecov](https://codecov.io/github/thepercival/php-sports-planning/graph/badge.svg?token=XOBQGY4D6Z)](https://codecov.io/github/thepercival/php-sports-planning)
+  
+[![Coverage](https://github.com/thepercival/php-sports-planning/actions/workflows/coverage.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/coverage.yml)
+
+Welcome to the php-sports-planning wiki! Table of Contents :
+
+[TOC]
+
+
+
+
+## Request-flow
+
+```mermaid
+sequenceDiagram
+        auto
+        actor req as Planning<br/>requester 
+        actor api as Planning<br/>API
+        actor topic as Orchestrate<br/>Topic
+        actor scheduled-orchestrator-process as Scheduled<br/>Orchestrator
+        actor bptopic as BestPlanning<br/>Receiver Topic
+        req->>api: GET {PlanningConfiguration}
+        api->>req: 200/202/204 Planning|null
+        api->>topic: 200/202/204 {PlanningConfiguration} 
+        topic->>scheduled-orchestrator-process: 200/202/204 {PlanningConfiguration} 
+        scheduled-orchestrator-process->>scheduled-orchestrator-process: orchestrate<br/>best-planning 
+        scheduled-orchestrator-process->>bptopic: send-best<br/>planning 
+        bptopic->>req: send-best<br/>planning 
+```
+
+## Orchestrate-best-planning
+1. With a [PlanningConfiguration](https://github.com/thepercival/php-sports-planning/blob/master/domain/PlanningConfiguration.php) you can define your planning. The [PlanningConfiguration](https://github.com/thepercival/php-sports-planning/blob/master/domain/PlanningConfiguration.php) will be validated in the constructor.
+2. With this [PlanningConfiguration](https://github.com/thepercival/php-sports-planning/blob/master/domain/PlanningConfiguration.php) the best-planning will be calculated
+
+## Orchestrate-planningConfiguration
+Leg hier uit dat eerst alleen wordt gekeken naar BatchGamesRange en niet naar gamesInARow. Bovenstaande staat misschien ook al iets over in de wiki.
+
+Scheduling en timeouts moeten hier beschreven worden. Bovenstaande staat misschien ook al iets over in de wiki.
+
+
+## Sources and thanks
+
 https://www.jdawiseman.com/papers/tournaments/tournaments.html
 https://www.durangobill.com/BridgeCyclicSolutions.html
 
 
-```mermaid
-sequenceDiagram
-        actor req as planning<br/>requester 
-        actor api as planning<br/>api
-        actor topic as calculate<br/>topic
-        req->>api: GET {inputconfig}
-        api->>req: 200/202/204 {planning}|null
-        api->>topic: 200/202/204 {inputconfig} 
-```
 
-Wanneer een a
-
-
-[![PHPUnit](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/phpunit.yml)
-
-[![codecov](https://codecov.io/github/thepercival/php-sports-planning/graph/badge.svg?token=XOBQGY4D6Z)](https://codecov.io/github/thepercival/php-sports-planning)
-
-[![Coverage](https://github.com/thepercival/php-sports-planning/actions/workflows/coverage.yml/badge.svg)](https://github.com/thepercival/php-sports-planning/actions/workflows/coverage.yml)
 
 # Sports
-Every sport has one of the defined [GameModes](#GameModes). Per gamemode there can be a 
+All sports are defined in the following [Sports-table](#Sports-table). 
 
-# GameModes
+# Sports-table
 |name|example|description|nrOfGamePlaces|
 | ---------- | -------- | -------- | ------- |
 |AllInOneGame|cycling, "formula 1"-racing, marathon|All competitors play which eachother in a game|nrOfPoulePlaces|
